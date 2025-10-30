@@ -1,0 +1,14 @@
+{
+  "applets": [{
+    "lastAccessTime": "2025-10-29T12:36:09.618353Z",
+    "firstAccessTime": "2025-10-29T12:36:09.618353Z",
+    "source": {
+      "drive": {
+        "resourceId": "1zOq0gEyy0psi1O_G_TSt-km0bv8-Stc9",
+        "revisionId": "0B7kJJo5zWjmwMTE2MkdxQkIyS2hxOVA1MWgwUm5mS1hXdStzPQ"
+      }
+    },
+    "name": "Meeting Link Security Scanner",
+    "description": "An application that uses AI to analyze meeting links for potential security threats and provides a one-click button to generate a safe, new Google Meet link."
+  }]
+}
